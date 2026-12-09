@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Jhon Saavedra — Software Development, Power Generation and Industrial Systems">
+  <defs>
+    <pattern id="grid-light" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFC" stop-opacity="0.96"/>
+      <stop offset="55%" stop-color="#F8FAFC" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0.18"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Base surface (R-COL-6 tinted neutral slate) -->
+  <rect width="1200" height="280" rx="12" fill="#F8FAFC"/>
+  <rect width="1200" height="280" rx="12" fill="url(#grid-light)"/>
+  <rect width="1200" height="280" rx="12" fill="url(#fade-light)"/>
+  <rect x="0.5" y="0.5" width="1199" height="279" rx="11.5" fill="none" stroke="#CBD5E1" stroke-width="1"/>
+
+  <!-- Technical waveform motif (R-IDE-3 + R-COL-2 single accent) -->
+  <g transform="translate(720, 48)">
+    <!-- Reference axis -->
+    <line x1="0" y1="92" x2="420" y2="92" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4 4"/>
+    <line x1="0" y1="32" x2="420" y2="32" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="0" y1="152" x2="420" y2="152" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- Secondary harmonic (subtle) -->
+    <path d="M 0 92 C 35 58, 70 58, 105 92 C 140 126, 175 126, 210 92 C 245 58, 280 58, 315 92 C 350 126, 385 126, 420 92"
+          fill="none" stroke="#94A3B8" stroke-width="1.25" opacity="0.45"/>
+
+    <!-- Primary AC waveform (single engineering blue accent #1D4ED8) -->
+    <path d="M 0 92 C 35 28, 70 28, 105 92 C 140 156, 175 156, 210 92 C 245 28, 280 28, 315 92 C 350 156, 385 156, 420 92"
+          fill="none" stroke="#1D4ED8" stroke-width="2.5" stroke-linecap="round"/>
+
+    <!-- Sample nodes -->
+    <circle cx="52.5" cy="44" r="3.5" fill="#1D4ED8"/>
+    <circle cx="210" cy="92" r="3.5" fill="#F8FAFC" stroke="#1D4ED8" stroke-width="2"/>
+    <circle cx="367.5" cy="140" r="3.5" fill="#1D4ED8"/>
+
+    <!-- Micro-specs (R-IDE-3 functional technical metadata) -->
+    <text x="0" y="16" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#64748B" letter-spacing="0.08em">SIGNAL · 60 HZ · TELEMETRY</text>
+    <text x="420" y="178" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#64748B" letter-spacing="0.06em">OPS · MAINTENANCE · SOFTWARE</text>
+  </g>
+
+  <!-- Left editorial typography (R-JER-1 single protagonist, R-TIP-3 tight display leading) -->
+  <g transform="translate(64, 72)">
+    <text x="0" y="0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#1D4ED8" letter-spacing="0.14em">PBI SAS  ·  SENA ADSO  ·  COLOMBIA</text>
+
+    <text x="0" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#0F172A" letter-spacing="-0.025em">Jhon Saavedra</text>
+
+    <text x="0" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#334155">Software Development · Power Generation &amp; Industrial Systems</text>
+
+    <line x1="0" y1="132" x2="540" y2="132" stroke="#E2E8F0" stroke-width="1"/>
+
+    <text x="0" y="160" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#475569" letter-spacing="0.03em">TypeScript  /  SvelteKit  /  React  /  Automation  /  Applied AI</text>
+  </g>
+</svg>
